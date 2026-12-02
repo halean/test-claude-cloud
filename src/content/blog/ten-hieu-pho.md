@@ -31,7 +31,9 @@ Rồi tôi ngồi nhìn các chiêu thức được thi triển ngay trước m�
 
 Kết quả: trong 1.056 hiệu phở trên bản đồ số TP.HCM, tên một hai tiếng vẫn chiếm gần một nửa. Chỉ có điều, mười quán cùng tên Phở Hùng, và cái tên dài nhất, “Phở Gà Ta Số 1 Hoàn Kiếm Hà Nội Phở Ngon Hà Huy Giáp”, được sinh ra từ áp lực tối ưu tìm kiếm trên internet.
 
-Cảm giác như ngày xưa ngồi xem bác thợ mộc đóng tủ thờ, con rồng dần hiện rõ qua từng nhát đục lượn theo sớ gỗ.
+Cảm giác như ngày xưa ngồi xem bác thợ mộc đóng tủ thờ, con rồng dần hiện rõ qua từng nhát đục lượn theo sớ gỗ.[^riemann]
+
+[^riemann]: Tháng 11/2026, một nhà toán học ở Anthropic cùng Claude công bố chứng minh giả thuyết Riemann, bài toán nổi tiếng nhất chưa có lời giải của toán học ([Nature](https://www.nature.com/articles/d41586-026-03812-7)). Chứng minh dài 17 triệu dòng, máy đã kiểm tra là đúng, nhưng chưa ai hiểu hết. Giới toán học bây giờ cũng đang ngồi xem bác thợ mộc: trầm trồ từng nhát đục, mà chưa hiểu bác đục thế nào.
 
 ---
 
