@@ -106,12 +106,56 @@ cho.” (Chắc chắn là 15–20k rồi.)
 
 ## 3. Xích lô
 
-Tối hôm qua hai bố con leo lên xe bus đi chợ Bến Thành. Ý đồ là đi ăn tối rồi dạo Bùi Viện. Tới chợ Bến Thành thì chân đau quá (hồi chiều bước hụt cầu thang trẹo cái bàn chân), lại có hai ông xích lô mời đi, 250k một chiếc một giờ, xích lô đạp chứ không có điện. Cò kè bớt một hồi, mình đồng ý đi 2 chiếc 400k (mấy ổng đồng ý đi một chiếc 250k hai người, nhưng thấy hơi bất tiện). Mình hỏi trả tiền chuyển khoản được không, mấy ổng nói được được.
+_Cập nhật: kể lại, tháng 12/2026._
 
-Hai chiếc xích lô đi vòng chợ Bến Thành, Dinh Độc Lập, nhà thờ Đức Bà, Nhà hát Lớn, đường Đồng Khởi, khách sạn Majestic, dinh Chú Hỏa rồi về Lê Thị Hồng Gấm ăn tối. Đi đường gặp bà mẹ chở hai đứa bé cỡ bảy tuổi, tụi nó mới nhìn thấy xe xích lô ở bên ngoài lần đầu.
+Tối hôm đó tôi rủ con lên trung tâm thành phố chơi rồi ăn tối. Ăn ở nhà mấy hôm nay cũng bắt đầu ngán rồi, và cái chân đau, hồi chiều chạy hụt cái bậc thềm, không cản được cái chân đi. Xe buýt lên tới trạm Hàm Nghi, đi cà nhắc qua chợ Bến Thành, cái chân đau gặp hai ông xích lô:
 
-Hai anh xích lô, một anh cũng cố gắng giới thiệu, nhưng không có năng khiếu, nói nhà thờ Đức Bà xây từ 1880, gạch phải mang từ Pháp qua để sửa nên mới lâu. Nhà mình ở Black Country xây năm 1890.
+— Lên tụi tui chở đi vòng trung tâm thành phố chứ chân kia đi đâu!
 
-Gần 1 tiếng, hai xe tới chỗ quán ăn, xuống xe trả tiền. Một anh móc điện thoại gọi cho thằng cháu, xin nó số tài khoản để chuyển khoản. May quá, trong túi mình còn đủ 400k, còn dư 50k biếu mấy ổng luôn. Chứ không đợi chuyển khoản hay ổng kêu chở đi rút tiền, quá tội.
+Cái đầu nghe cái chân. Nhưng cái đầu là cái đầu trả giá. Ông xích lô đàn anh nói:
 
-Nghĩ thấm thía câu nói anh Nam Đào truyền lại năm nào: chân dài làm người mẫu, chân ngắn đạp xích lô.
+— 500k.\
+— 300k.\
+— 450k.\
+— 300k, mà thôi, ba con tôi đi bộ tí là tới.\
+— 300k, hai cha con lên xe kia nhé!
+
+Tôi nhìn mình, rồi nhìn thằng con 17 tuổi, rồi nói:
+
+— Thôi, đi hai chiếc, 450k, mà chuyển khoản được không, tôi không có tiền mặt.\
+— Được được!
+
+Hai anh xích lô phấn khởi, hai ba con phấn khởi, leo lên.
+
+— Tí không về đây, mà về bên Lê Thị Hồng Gấm nhé.\
+— OK, OK.
+
+Anh xích lô chở tôi cởi mở, anh giới thiệu: đường Pasteur với các cửa hàng hiệu, Dinh Độc Lập, Nhà thờ Đức Bà xây năm 1880, giờ đang sửa chữa, gạch phải nhập từ Pháp qua cho nên lâu. Tôi định nói với anh nhà tôi xây năm 1890, gạch cũ còn khá nhiều, nhưng chỉ cười cười. Anh luôn động viên hai ba con chụp hình.
+
+Hai chiếc xích lô đang chạy ngang Nhà hát Thành phố thì tôi nghe tiếng một bé gái cỡ sáu tuổi hỏi mẹ: “Đây là xích lô phải không mẹ?” Hai mẹ con đang chở nhau đi dạo trung tâm trên một cái Honda. Xe tụi tôi tiếp tục lên tới Khách sạn Majestic, đường Hàm Nghi, Dinh Chú Hỏa, rồi về Lê Thị Hồng Gấm, dừng ở tiệm “Today with you” Italian food, 5 sao theo Google Maps.
+
+Xuống xe, tôi hỏi anh xích lô số tài khoản.
+
+— Để tui gọi cho thằng cháu, nó đọc cho anh số tài khoản, anh chuyển vào.\
+— An toàn không? — tôi phân vân.\
+— Hay để tui chở anh đi rút tiền.
+
+Tôi lục hết túi áo lẫn túi quần, may quá còn đủ 500k, thế là đưa mấy ảnh hết.
+
+### Today with you
+
+Tôi chọn “Today with you” trên Google Maps: Italian food, trung tâm, 5 sao đánh giá, mới. Hỏi tiếp tân: “Còn bàn không con?” “Chú chờ tí nhé.” Rồi tụi nó mời lên lầu.
+
+Chưa bao giờ tôi tới một quán ăn mà khách hàng toàn dưới 25, toàn bộ, trừ tôi. Băn khoăn không biết làm gì, tôi và con ngồi vào bàn, gọi món: ragu pasta cho con và tomato bruschetta cho mình. Tranh thủ trong lúc đợi, tôi quan sát chung quanh. Một cặp nam nữ, mỗi đứa tập trung vào điện thoại của mình. Hai đứa con gái, đứa này nói với đứa kia: “Giờ uống nước dừa tí uống rượu có sao không?” Mỗi bàn đều có một cái hộp mây dưới chân: dù, túi xách được bỏ vào đó, gọn, sạch và không chiếm chỗ.
+
+Thức ăn được dọn lên, ragu pasta ngoài ragu còn có một miếng thịt bò nướng. Ông chủ hàng ăn nhỏ ở Bologna sẽ nói gì, tôi vụt nghĩ. Con tôi nói hộ: “This is mildly blasphemous.” Bruschetta được dọn kèm với dầu ớt.
+
+Thì ra là quán theo phong cách Ý-Seoul chứ không phải Ý-Bologna. Người trẻ chưa có tiền/thời gian đi Seoul thì hẹn hò ở đây cũng giống trên phim Hàn rồi. Còn tôi và con thì một bữa ăn đổi món, lạ.
+
+Ăn xong, tôi kêu mấy đứa nhỏ tính tiền. Tụi nó cầm cái máy tính tiền ra. Nhìn số tiền, tôi bảo: “Cộng thêm típ vào giúp chú, chú không cầm tiền mặt.” Hai đứa lúng túng không biết làm thế nào, rồi hỏi một đứa thứ ba, rồi nói: “Thôi khỏi chú à.”
+
+Con tôi hỏi:
+
+— “How was your driver? Mine was pretty quiet. I had to talk to him first. Did you know he has been working as a xích lô driver for 30 years?”\
+— “You were talking to him in Vietnamese? How did you know to ask ‘chú đạp xích lô lâu chưa’? Most appropriate, An, most appropriate.”\
+— “No, I did not ask that. I asked: ‘Chú đạp có mệt không?’ Then he said, ‘Quen rồi con, chú đạp xích lô ba mươi năm nay.’ Since then, he talked more, knowing that I could speak Vietnamese. When we passed the Majestic Hotel, I almost told him that you and my mum got married there.”
