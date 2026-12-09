@@ -158,4 +158,4 @@ Con tôi hỏi:
 
 — “How was your driver? Mine was pretty quiet. I had to talk to him first. Did you know he has been working as a xích lô driver for 30 years?”\
 — “You were talking to him in Vietnamese? How did you know to ask ‘chú đạp xích lô lâu chưa’? Most appropriate, An, most appropriate.”\
-— “No, I did not ask that. I asked: ‘Chú đạp có mệt không?’ Then he said, ‘Quen rồi con, chú đạp xích lô ba mươi năm nay.’ Since then, he talked more, knowing that I could speak Vietnamese. When we passed the Majestic Hotel, I almost told him that you and my mum got married there.”
+— “No, I did not ask that. I asked: ‘Chú đạp có mệt không?’ Then he said, ‘Quen rồi con, chú đạp xích lô ba mươi năm nay.’ Since then, he talked more, knowing that I could speak Vietnamese. When we passed the Majestic Hotel, I almost told him that you and mum got married there.”
