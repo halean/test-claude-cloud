@@ -7,7 +7,7 @@ lang: vi
 draft: false
 ---
 
-Sáng thứ sáu, bữa sáng của con đã xong: mì xào gà với đậu cô ve dẹt và nấm đùi gà. Nói cho nó sang, chứ cũng chỉ là thức ăn nhặt nhạnh, bỏ vào chảo xào lên, bà xã làm một nửa, mình làm một nửa. Bữa sáng của chim, chuột, sóc cũng đã xong: yến mạch bị hôi dầu. Người ăn chê chứ chim chuột vẫn rất thích. Con sóc dùng hai tay nhặt từng hạt yến mạch thấy thương quá. Mai sẽ cho mày ăn hạt hướng dương, món khoái khẩu đúng không? Bồ câu và chim sẻ cùng nhau quẹt mỏ tìm sâu, không tìm được sâu thì ăn tạm mấy hạt vậy. Con chuột thấy chim sóc ăn uống tưng bừng cũng chạy ra xem, xong rồi chạy vào hang trở lại.
+Sáng thứ sáu, bữa sáng của con đã xong: mì xào gà với đậu cô ve dẹt và nấm đùi gà. Nói cho nó sang, chứ cũng chỉ là thức ăn nhặt nhạnh, bỏ vào chảo xào lên, bà xã làm một nửa, mình làm một nửa. Bữa sáng của chim, chuột, sóc cũng đã xong: yến mạch bị hôi dầu. Người ăn chê chứ chim chuột vẫn rất thích. Con sóc dùng hai tay nhặt từng vảy yến mạch thấy thương quá. Mai sẽ cho mày ăn hạt hướng dương, món khoái khẩu đúng không? Bồ câu và chim sẻ cùng nhau quẹt mỏ tìm sâu, không tìm được sâu thì ăn tạm mấy vảy dẹt dẹt thơm thơm vậy. Con chuột thấy chim sóc ăn uống tưng bừng cũng chạy ra xem, xong rồi chạy vào hang trở lại.
 
 Tôi ngồi ở góc phòng, gọi "Alexa, play music". Năm nay Alexa đã tốt lên, chơi đúng các bản nhạc mà cả nhà đều công nhận, Richard Clayderman, Paul Mauriat, và các bài tương tự. Âm thanh từ Alexa dot cũng có âm hình: tiếng nhạc như từ góc khác vọng về chứ không phải từ dot vọng ra.
 
