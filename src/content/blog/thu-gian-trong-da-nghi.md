@@ -11,7 +11,7 @@ Sáng thứ sáu, bữa sáng của con đã xong: mì xào gà với đậu cô
 
 Tôi ngồi ở góc phòng, gọi "Alexa, play music". Năm nay Alexa đã tốt lên, chơi đúng các bản nhạc mà cả nhà đều công nhận, Richard Clayderman, Paul Mauriat, và các bài tương tự. Âm thanh từ Alexa dot cũng có âm hình: tiếng nhạc như từ góc khác vọng về chứ không phải từ dot vọng ra.
 
-Đã gần nửa tháng 12, không ai kêu làm nữa. Mọi người chuẩn bị nghỉ lễ, khoá sổ, kết toán, các dự án mới để ngân sách năm sau. Tháng này không có việc thì tháng sau không có tiền, chỉ có chi mà không có thu.
+Đã gần nửa tháng 12, không ai kêu làm nữa. Mọi người chuẩn bị nghỉ lễ, khoá sổ, kết toán, các dự án mới để ngân sách năm sau. Tháng này không có việc thì tháng sau không có tiền, chỉ có chi mà không có thu. Quota Claude và GPT Codex tuần này cũng gần hết. Các dự án bày ra để giết thời gian cũng phải tạm dừng: chỉ có thời gian mà cũng không giết được.
 
 Thế nhưng tôi lại thấy thư giãn chứ không lo âu như thường lệ. Tôi nghi ngờ cảm giác thư giãn này và bắt đầu tìm lý do. Ngày nắng hiếm hoi trong mùa đông? Bà xã nói những lời dịu ngọt? Con đi học đúng giờ? Âm nhạc làm thư giãn? Chấp nhận? Khởi đầu của kết thúc? Tôi không biết, nhưng dù sao thư giãn trong đa nghi vẫn tốt hơn là đa nghi mà không thư giãn.
 
