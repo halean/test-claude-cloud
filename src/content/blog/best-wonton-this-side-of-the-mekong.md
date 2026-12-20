@@ -18,6 +18,6 @@ Half went into soup and half went into the pan to fry.
 
 My son said they were so good (the fried prawn ones). My wife said they were so good. I never tasted them myself, because they were gone before I'd finished cooking the meat batch.
 
-Son probably would ask for recipes. And I would say: put things in as you feel them. If it doesn't taste good, try again next time. Trust your instincts, your wants, your needs, yourself.
+Son probably would ask for recipes. And I would say: put things in as you feel them. If it doesn't taste good, try again next time. Trust your instincts, your wants, your needs: your self.
 
 I felt good about myself, again, for the next few hours, at least.
