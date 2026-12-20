@@ -12,7 +12,7 @@ draft: false
 
 Best wonton this side of the Mekong, or M6 to be exact.
 
-Waking up with the usual angers, worries, and upsets, I had to find something to press, to squeeze, to seal. I found it: making dumplings. I made two fillings. One was pork mince with the usual aromatics (onion, garlic) and some mushroom fillers. The other was prawn, mushrooms and carrot, plus, wait for it, rehydrated dried longan with miso paste. I like longan for its texture, and we would put a bit of sugar in our food anyway, so why not both. I needed longan to vent the steam. Then I pressed them down, squeezed them hard, and I sealed them tight.
+Waking up with the morning angers, worries, and upsets, I had to find something to press, to squeeze, to seal. I found it: making dumplings. I made two fillings. One was pork mince with the usual aromatics (onion, garlic) and some mushroom fillers. The other was prawn, mushrooms and carrot, plus, wait for it, rehydrated dried longan with miso paste. I like longan for its texture, and we would put a bit of sugar in our food anyway, so why not both. I needed longan to vent the steam. Then I pressed them down, squeezed them hard, and I sealed them tight.
 
 Half went into soup and half went into the pan to fry.
 
