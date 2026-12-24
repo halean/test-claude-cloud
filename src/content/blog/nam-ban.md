@@ -19,4 +19,4 @@ Mấy cô bé cò đất chạy xe a còng, chạy mô tô, trên địa hình p
 
 [Xem chuyến đi Nam Ban 3D](../../nam-ban/): Nhà Xe Sơn Hà → An’s Healing Farm, 4,91 km.
 
-Phần 3D này agent của tôi dựng trong 20 phút, tốn 5% quota, từ hai câu prompt và bài bút ký ở trên.
+Phần 3D này agent của tôi dựng trong 20 phút, tốn 5% weekly quota, từ hai câu prompt và bài bút ký ở trên.
