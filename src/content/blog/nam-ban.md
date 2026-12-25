@@ -19,4 +19,6 @@ Mấy cô bé cò đất chạy xe a còng, chạy mô tô, trên địa hình p
 
 [Mở toàn màn hình](../../nam-ban/?autoplay): Nhà Xe Sơn Hà → An’s Healing Farm, 4,91 km.
 
+Nhạc nền: The Entertainer của Scott Joplin, bản tôi dựng trên [PocketBand](https://pocketband.dns.army/jukebox/?song=entertainer).
+
 Phần 3D này agent của tôi dựng trong 40 phút, tốn 6% weekly quota, từ năm câu prompt và bài bút ký ở trên.
