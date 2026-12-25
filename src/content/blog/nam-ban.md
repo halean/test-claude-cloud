@@ -22,3 +22,30 @@ Mấy cô bé cò đất chạy xe a còng, chạy mô tô, trên địa hình p
 Nhạc nền: The Entertainer của Scott Joplin, bản tôi dựng trên [PocketBand](https://pocketband.dns.army/jukebox/?song=entertainer).
 
 Phần 3D này agent của tôi dựng trong 40 phút, tốn 6% weekly quota, từ năm câu prompt và bài bút ký ở trên.
+
+### Năm câu prompt
+
+— 01 —
+
+> 1\) My piece of writing: _(bài bút ký ở trên)_
+>
+> 2\. What I want: reconstruct the bike trip.\
+> 3\. The trip map is included\
+> 4\. Use as much as possible the real terrain\
+> 5\. Reconstruct the bikes: Honda @ and a Honda wave
+
+— 02 —
+
+> the road surface definitely not smooth
+
+— 03 —
+
+> great, now: have the leading bike weaving smoothly through bumps, and the following one struggling. Also procedurally improve the foliage
+
+— 04 —
+
+> is it not wonderful: a memory, a description, 20 mins, 5% weekly quota
+
+— 05 —
+
+> now make it more photorealistic. Also a few houses look submerged. Also make the houses look lived in
