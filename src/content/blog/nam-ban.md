@@ -17,6 +17,6 @@ Mấy cô bé cò đất chạy xe a còng, chạy mô tô, trên địa hình p
 
 <iframe class="ride" title="Chuyến đi Nam Ban 3D" allow="fullscreen" loading="lazy" style="display:block;width:100%;aspect-ratio:16/10;min-height:480px;border:0;border-radius:8px;background:#1d332a" srcdoc='<style>html,body{margin:0;height:100%;background:#1d332a}a{display:block;height:100%;position:relative}img{width:100%;height:100%;object-fit:cover;display:block}b{position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:#ffcf62;box-shadow:0 4px 24px #0006}b:after{content:"";position:absolute;left:30px;top:22px;border-style:solid;border-width:16px 0 16px 26px;border-color:transparent transparent transparent #152d23}a:hover b{transform:scale(1.08)}</style><a href="../../nam-ban/?autoplay" aria-label="Phát chuyến đi Nam Ban 3D"><img src="../../nam-ban/preview.jpg" alt="Chuyến đi Nam Ban dựng lại 3D: hai chiếc xe máy trên con đường bê tông giữa hai hàng hoa dại, biển Nhà Xe Sơn Hà."><b></b></a>'></iframe>
 
-[Mở toàn màn hình](../../nam-ban/): Nhà Xe Sơn Hà → An’s Healing Farm, 4,91 km.
+[Mở toàn màn hình](../../nam-ban/?autoplay): Nhà Xe Sơn Hà → An’s Healing Farm, 4,91 km.
 
 Phần 3D này agent của tôi dựng trong 40 phút, tốn 6% weekly quota, từ năm câu prompt và bài bút ký ở trên.
