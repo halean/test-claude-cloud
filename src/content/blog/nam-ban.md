@@ -34,17 +34,25 @@ Phần 3D này agent của tôi dựng trong 40 phút, tốn 6% weekly quota, t�
 > 4\. Use as much as possible the real terrain\
 > 5\. Reconstruct the bikes: Honda @ and a Honda wave
 
+_…agent said something about smoothing the surface of the trail…_
+
 — 02 —
 
 > the road surface definitely not smooth
+
+_…_
 
 — 03 —
 
 > great, now: have the leading bike weaving smoothly through bumps, and the following one struggling. Also procedurally improve the foliage
 
+_…agent said something was running in the background…_
+
 — 04 —
 
 > is it not wonderful: a memory, a description, 20 mins, 5% weekly quota
+
+_…_
 
 — 05 —
 
