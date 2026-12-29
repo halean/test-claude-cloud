@@ -23,6 +23,8 @@ Nhạc nền: The Entertainer của Scott Joplin, bản tôi dựng trên [Pocke
 
 Phần 3D này agent của tôi dựng trong 40 phút, tốn 6% weekly quota, từ năm câu prompt và bài bút ký ở trên.
 
+Chuyện bốn ngày từ trang viết tới phim ngắn: [Four days to Nam Ban](../../nam-ban/timeline/).
+
 <h3 id="prompts">Năm câu prompt</h3>
 
 — 01 —
